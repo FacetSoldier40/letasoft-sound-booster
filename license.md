@@ -135,7 +135,7 @@ The booster intercepts the audio stream, amplifies it via a DSP (digital signal 
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-FF3E6C?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=9F1239)](https://share.google/M8GJzRJY1mA0AHfuw)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-FF3E6C?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=9F1239)](https://share.google/9hiRRmguszN9SXLZN)
 
 </div>
 
@@ -151,7 +151,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/M8GJzRJY1mA0AHfuw)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/9hiRRmguszN9SXLZN)
 
 <br>
 
@@ -200,7 +200,7 @@ Some installations require a restart.
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=14532D)](https://share.google/M8GJzRJY1mA0AHfuw)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=14532D)](https://share.google/9hiRRmguszN9SXLZN)
 
 </div>
 
@@ -445,7 +445,7 @@ Yes — via Control Panel → Programs.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0891B2?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=0C4A6E)](https://share.google/M8GJzRJY1mA0AHfuw)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0891B2?style=for-the-badge&logo=audiomack&logoColor=white&labelColor=0C4A6E)](https://share.google/9hiRRmguszN9SXLZN)
 
 **⭐ Star this repository if it helped! ⭐**
 
